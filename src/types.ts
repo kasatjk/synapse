@@ -1,5 +1,7 @@
+export type SubjectId = 'biology' | 'geography';
+
 export interface SubjectMeta {
-  id: string;
+  id: SubjectId;
   name: string;
   quote: string;
   accentColor: string;
